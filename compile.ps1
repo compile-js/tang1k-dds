@@ -1,0 +1,1 @@
+Remove-Item -Path "./fpga" -Recurse -Force ; C:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\gw_sh.exe .\compile.tcl; C:\Gowin\Gowin_V1.9.11.03_Education_x64\Programmer\bin\programmer_cli.exe  --device GW1NZ-1 --run 2 --fsFile $pwd/fpga/fpga_pro/impl/pnr/fpga_output.fs  --cable-index 1 ;[System.Media.SystemSounds]::Asterisk.Play()
